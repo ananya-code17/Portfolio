@@ -25,6 +25,7 @@ This portfolio was built using:
 📁 Folder Structure
 Portfolio/
 ├── assets/ # Images, icons, animations
+
 ├── css/ # Stylesheets
 │ └── style.css
 ├── js/ # JavaScript files
