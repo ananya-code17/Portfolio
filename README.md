@@ -29,7 +29,7 @@ Portfolio/
 
 ├── css/ # Stylesheets
 
-│ └── style.css
+└── style.css
 
 ├── js/ # JavaScript files
 │ └── index.js
