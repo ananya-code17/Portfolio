@@ -8,7 +8,7 @@ This repository contains the complete source code for my **portfolio website**, 
 - Showcase of skills
 - Projects & experience
 - Contact information
-It is designed to reflect my web development skills, UI design, and frontend fundamentals.
+It is designed to reflect my web development skills, UI design, and frontend fundamentals and data analytics skills.
 
 🚀 Live Demo
 🔗 View the live site:  
