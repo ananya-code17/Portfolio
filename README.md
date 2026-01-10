@@ -32,7 +32,8 @@ Portfolio/
 └── style.css
 
 ├── js/ # JavaScript files
-│ └── index.js
+
+└── index.js
 
 ├── index.html # Main portfolio page
 
